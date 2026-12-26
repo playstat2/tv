@@ -1948,9 +1948,9 @@
 		//"logo": "http://diyp2.112114.xyz/logo/{name}.png"
     },
         {
-           "name": "天天",
+           "name": "無雙",
       "type": 0,
-      "url": "http://rihou.cc:55/lib/kx2024.txt",
+      "url": "http://gc.gt.tc/c/無雙.txt",
       "ua": "okhttp/3.15",
       "playerType": 1,
      "epg": "http://diyp2.112114.xyz/?ch={name}&date={date}"
